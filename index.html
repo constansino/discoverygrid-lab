@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiscoveryGrid Lab</title>
+    <meta
+      name="description"
+      content="DiscoveryGrid Lab helps freelancers, agencies, and consultants run better discovery calls, ask sharper questions, and turn conversations into quote-ready scope."
+    />
+    <meta name="theme-color" content="#f8f0ea" />
+    <meta property="og:title" content="DiscoveryGrid Lab" />
+    <meta
+      property="og:description"
+      content="Generate discovery call openers, question flows, recap notes, and next-step routes without sounding generic."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-left"></div>
+    <div class="glow glow-right"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">DG</span>
+        <span class="brand-copy">
+          <strong>DiscoveryGrid Lab</strong>
+          <small>Call Structuring Tool</small>
+        </span>
+      </a>
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 14</p>
+          <h1>Run the call like it leads somewhere instead of ending in blur.</h1>
+          <p class="lead">
+            DiscoveryGrid Lab turns a vague client call into a cleaner opener, sharper
+            question flow, recap summary, and next-step route for freelancers, agencies,
+            and consultants who need better signal before pricing.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Call</button>
+          </div>
+          <ul class="metric-grid">
+            <li>
+              <strong>Open</strong>
+              <span>set the frame fast</span>
+            </li>
+            <li>
+              <strong>Probe</strong>
+              <span>pull out real signal</span>
+            </li>
+            <li>
+              <strong>Route</strong>
+              <span>move toward quote or discovery</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Bad discovery calls do not fail because the questions are missing. They fail because the call never gets shaped into decision-making information.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Frame</h3>
+              <p>Start with an opener that tells the lead what this call is actually for.</p>
+            </article>
+            <article>
+              <h3>Probe</h3>
+              <p>Ask for goals, constraints, approvals, and budget instead of staying in surface language.</p>
+            </article>
+            <article>
+              <h3>Summarize</h3>
+              <p>Turn the conversation into something quote-ready or clearly route it to the right next step.</p>
+            </article>
+            <article>
+              <h3>Monetize</h3>
+              <p>Use the free tool to sell discovery packs, intake systems, and proposal prep support.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Call Presets</p>
+          <h2>Start from the call pattern instead of hoping a generic chat turns into a clean brief.</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="discoveryForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Discovery Builder</p>
+              <h2>Build the call before the conversation wanders into anecdotes and half-decisions.</h2>
+            </div>
+
+            <label class="field">
+              <span>Call preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Lead type</span>
+                <select id="leadType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Project type</span>
+                <select id="projectType">
+                  <option value="brand">Brand or design work</option>
+                  <option value="web">Website or landing page</option>
+                  <option value="content">Content or messaging work</option>
+                  <option value="growth">Growth or marketing sprint</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Call goal</span>
+                <select id="callGoal">
+                  <option value="quote">Move toward quote</option>
+                  <option value="audit">Route to paid audit</option>
+                  <option value="brief">Collect clearer brief</option>
+                  <option value="decline">Check if it should be declined</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and strategic</option>
+                  <option value="warm">Warm and helpful</option>
+                  <option value="firm">Firm and selective</option>
+                  <option value="direct">Direct and commercial</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Call control</span>
+              <input id="control" type="range" min="1" max="5" value="3" />
+              <small><strong id="controlValue">Balanced</strong> control over the conversation.</small>
+            </label>
+
+            <fieldset class="field checklist">
+              <legend>What to surface</legend>
+              <label><input type="checkbox" value="goal" /> underlying business goal</label>
+              <label><input type="checkbox" value="bottleneck" /> real bottleneck</label>
+              <label><input type="checkbox" value="budget" /> budget signal</label>
+              <label><input type="checkbox" value="timeline" /> delivery timeline</label>
+              <label><input type="checkbox" value="approvals" /> who approves decisions</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the red flag, missing detail, or opportunity you want the discovery call to unpack."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One opener, one question set, one recap summary, one route to the next step.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Call Opener</p>
+                    <h3 id="openerTitle">How to open</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="openerText" type="button">Copy</button>
+                </div>
+                <pre id="openerText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Question Grid</p>
+                    <h3 id="questionsTitle">What to ask</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="questionsText" type="button">Copy</button>
+                </div>
+                <pre id="questionsText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Recap Summary</p>
+                    <h3 id="recapTitle">What to send after</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="recapText" type="button">Copy</button>
+                </div>
+                <pre id="recapText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Next Route</p>
+                    <h3>Where the lead goes next</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="routeText" type="button">Copy</button>
+                </div>
+                <pre id="routeText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Red Flag Note</p>
+                    <h3>What to say if fit is weak</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="redflagText" type="button">Copy</button>
+                </div>
+                <pre id="redflagText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium discovery support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the hook, then sell the sales hygiene behind better discovery and cleaner proposals.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Discovery Script Pack</h3>
+            <p>Build structured call flows, recap templates, and red-flag filters for your niche.</p>
+          </article>
+          <article>
+            <h3>Intake System Cleanup</h3>
+            <p>Fix messy qualification and route more leads into paid discovery instead of free consulting.</p>
+          </article>
+          <article>
+            <h3>Proposal Prep Sprint</h3>
+            <p>Turn noisy calls into cleaner scope, better quotes, and fewer weak-fit projects.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for discovery scripts, intake systems, or proposal-prep support.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>DiscoveryGrid Lab is a lightweight call-structuring surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
